@@ -1,0 +1,10 @@
+venv/
+__pycache__/
+*.pyc
+.env
+data/cache/
+data/charts/
+data/reports/
+.streamlit/secrets.toml
+# Raw screenshots dumped in root
+/Καταγραφή*.PNG

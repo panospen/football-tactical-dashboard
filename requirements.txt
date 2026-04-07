@@ -1,0 +1,9 @@
+statsbombpy>=1.13.0
+pandas>=2.0.0
+numpy>=1.24.0
+mplsoccer>=1.2.0
+matplotlib>=3.7.0
+networkx>=3.0
+streamlit>=1.30.0
+scipy>=1.10.0
+fpdf2>=2.7.0
